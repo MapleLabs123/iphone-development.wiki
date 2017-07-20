@@ -12,7 +12,7 @@ Iphone Applications helps to establish a direct communication to your customers 
 **Business Activities**
 Company’s business activities like manage customer employee contacts , business transactions  etc can be easily managed with the help of these iPhone applications.
 
-**Products Availability **
+**Products Availability**
 A great user interface or user friendly features helps customers to browse more easily the gallery of products.
 
 **Brand Promotion & Awareness**
